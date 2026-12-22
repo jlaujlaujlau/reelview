@@ -1,0 +1,9 @@
+out/
+venv/
+__pycache__/
+*.log
+*.state
+*.off
+*.bak*
+reel-queue.txt
+.env*
